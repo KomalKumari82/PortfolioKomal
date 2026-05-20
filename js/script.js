@@ -27,10 +27,7 @@ mobileLinks.forEach(link => {
 showContactBtn.addEventListener('click', () => {
     // Replace with your actual email and phone number
     const myEmail = "komlkri2004@gmail.com";
-    const myPhone = "7903086451";
-
     modalEmailSpan.textContent = myEmail;
-    modalPhoneSpan.textContent = myPhone;
     contactModal.classList.remove('hidden');
 });
 
